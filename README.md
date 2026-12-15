@@ -18,7 +18,7 @@ No dependencies or build step are needed to *use* the extension; it ships as pla
 
 1. **Get the code**
    ```bash
-   git clone <your-repo-url> RoProximity
+   git clone https://github.com/Banoonipple/RoProximity.git
    cd RoProximity
    ```
    …or unzip `RoProximity-1.0.0.zip` into a folder.

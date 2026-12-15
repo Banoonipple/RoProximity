@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RoProximity Dashboard</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/components.css" />
+    <link rel="stylesheet" href="../settings/settings.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="../assets/icons/icon48.png" alt="" width="32" height="32" />
+          <div>
+            <div class="brand__name">RoProximity</div>
+            <div class="brand__sub">Verified Connection Finder</div>
+          </div>
+        </div>
+        <nav class="nav" id="nav" aria-label="Sections"></nav>
+        <div class="sidebar__status" id="sidebar-status"></div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <h1 class="topbar__title" id="page-title">Overview</h1>
+            <p class="topbar__sub" id="page-sub"></p>
+          </div>
+          <div class="topbar__actions" id="topbar-actions"></div>
+        </header>
+        <div id="demo-banner"></div>
+        <div class="content" id="content"></div>
+      </main>
+    </div>
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>

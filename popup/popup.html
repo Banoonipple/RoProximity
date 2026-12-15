@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RoProximity</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/components.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup" id="app">
+      <header class="pp-header">
+        <img class="pp-logo" src="../assets/icons/icon48.png" alt="" width="30" height="30" />
+        <div class="pp-brand">
+          <h1>RoProximity</h1>
+          <p>Verified Connection Finder</p>
+        </div>
+        <div class="pp-header__actions" id="header-actions"></div>
+      </header>
+
+      <div id="demo-banner"></div>
+
+      <section class="pp-section" id="form-section" aria-label="New search">
+        <form id="search-form" novalidate>
+          <div class="field">
+            <label class="label" for="account">Your Roblox account</label>
+            <div class="input-wrap" id="account-wrap">
+              <input class="input" id="account" name="account" autocomplete="off" spellcheck="false" placeholder="Username or user ID" maxlength="120" />
+            </div>
+            <div class="pp-row">
+              <span class="hint" id="account-hint">Empty = your signed-in roblox.com account.</span>
+              <button class="btn btn--ghost btn--sm" type="button" id="use-me">Use mine</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="label" id="mode-label">Search mode</span>
+            <div class="segmented" role="group" aria-labelledby="mode-label" id="modes"></div>
+            <div class="hint" id="mode-desc"></div>
+          </div>
+
+          <div id="deep-options" hidden></div>
+
+          <div class="error-text" id="form-error" role="alert"></div>
+          <button class="btn btn--primary btn--lg btn--block" type="submit" id="find-btn">Find Verified Users</button>
+        </form>
+      </section>
+
+      <section class="pp-section pp-live" id="live-section" hidden aria-label="Live search"></section>
+
+      <section class="pp-section" id="results-section" aria-label="Closest verified connections">
+        <div class="pp-section__head">
+          <h2 class="section-title">Closest verified connections</h2>
+          <span id="results-tag"></span>
+        </div>
+        <div id="results-note"></div>
+        <div class="pp-results" id="results"></div>
+        <button class="btn btn--block" type="button" id="open-dashboard">Open Full Dashboard</button>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+.roproximity-wrap { display: inline-flex; margin: 8px 0 0; }
+.roproximity-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 36px; padding: 0 14px;
+  border: 1px solid rgba(0, 162, 255, 0.45); border-radius: 8px;
+  background: #151a25; color: #f5f7fa;
+  font: 600 14px/1 'Builder Sans', 'Gotham SSm A', 'Gotham SSm B', system-ui, sans-serif;
+  cursor: pointer; transition: background 140ms ease, border-color 140ms ease;
+}
+.roproximity-btn:hover { background: #1c2333; border-color: #00a2ff; }
+.roproximity-btn:focus-visible { outline: 2px solid #00a2ff; outline-offset: 2px; }
+.roproximity-btn__dot { width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, #805cff, #00a2ff); }
+.roproximity-btn--floating { position: fixed; right: 20px; bottom: 20px; z-index: 2147483000; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }

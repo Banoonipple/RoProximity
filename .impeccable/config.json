@@ -1,0 +1,80 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "styles/base.css"
+        ],
+        "createdAt": "2026-12-15T07:17:46.930Z",
+        "reason": "user spec: 'Tasteful blue glows for verified accounts' (RoProximity brief section 9)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "dashboard/dashboard.html"
+        ],
+        "createdAt": "2026-12-15T07:20:41.724Z",
+        "reason": "user spec: 'Tasteful blue glows for verified accounts' — glow only on verified avatars/cards via base.css --glow"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "popup/popup.html"
+        ],
+        "createdAt": "2026-12-15T07:20:41.733Z",
+        "reason": "user spec: 'Tasteful blue glows for verified accounts' — glow only on verified avatars/cards via base.css --glow"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "settings/settings.html"
+        ],
+        "createdAt": "2026-12-15T07:20:41.742Z",
+        "reason": "user spec: 'Tasteful blue glows for verified accounts' — glow only on verified avatars/cards via base.css --glow"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "styles/base.css"
+        ],
+        "createdAt": "2026-12-15T07:31:30.586Z",
+        "reason": "pulse only on .pill--live, rendered solely while a search is actively running (genuinely live state)"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "popup/popup.html"
+        ],
+        "createdAt": "2026-12-15T07:31:30.594Z",
+        "reason": "pulse only on .pill--live, rendered solely while a search is actively running (genuinely live state)"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "settings/settings.html"
+        ],
+        "createdAt": "2026-12-15T07:31:30.602Z",
+        "reason": "pulse only on .pill--live, rendered solely while a search is actively running (genuinely live state)"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "dashboard/dashboard.html"
+        ],
+        "createdAt": "2026-12-15T07:31:30.610Z",
+        "reason": "pulse only on .pill--live, rendered solely while a search is actively running (genuinely live state)"
+      }
+    ]
+  }
+}

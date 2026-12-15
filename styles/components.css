@@ -1,0 +1,34 @@
+/* Result cards and empty states (popup + dashboard). */
+
+.rcard {
+  position: relative;
+  display: grid; grid-template-columns: 22px auto 1fr; gap: 12px; align-items: start;
+  padding: 14px; border-radius: var(--radius-lg);
+  background: var(--card); border: 1px solid var(--border);
+  transition: border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.rcard::before {
+  content: ''; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(135deg, rgba(0, 162, 255, 0.16), transparent 45%);
+  opacity: 0.7;
+}
+.rcard:hover { border-color: rgba(0, 162, 255, 0.45); box-shadow: var(--glow); }
+.rcard--compact { padding: 10px 12px; gap: 10px; grid-template-columns: 20px auto 1fr; border-radius: var(--radius); }
+.rcard--provisional { border-style: dashed; }
+.rcard__rank { font-size: 11px; font-weight: 700; color: var(--text-3); padding-top: 3px; }
+.rcard__body { min-width: 0; display: flex; flex-direction: column; gap: 3px; position: relative; }
+.rcard__name { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.rcard__display { font-weight: 650; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rcard--compact .rcard__display { font-size: 13px; }
+.rcard__user { font-size: 11.5px; color: var(--text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rcard__meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; }
+.rcard__dist { font-size: 12px; font-weight: 600; color: var(--text-2); }
+.rcard__path { margin-top: 8px; padding: 8px; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--border-soft); }
+.rcard__path .alt-paths { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); }
+.rcard__checked { font-size: 11px; margin-top: 2px; }
+.rcard__actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 22px 12px; color: var(--text-2); }
+.empty__icon { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--card-2); border: 1px solid var(--border); color: var(--text-3); margin-bottom: 4px; }
+.empty__title { font-weight: 650; color: var(--text); }
+.empty__body { font-size: 12px; max-width: 300px; }

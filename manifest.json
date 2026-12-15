@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "RoProximity — Verified Connection Finder",
+  "short_name": "RoProximity",
+  "version": "1.0.0",
+  "description": "Find the closest officially verified Roblox accounts in your accessible connection network. Read-only; data stays on your device.",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "assets/icons/icon16.png",
+    "32": "assets/icons/icon32.png",
+    "48": "assets/icons/icon48.png",
+    "128": "assets/icons/icon128.png"
+  },
+  "action": {
+    "default_title": "RoProximity",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/icon16.png",
+      "32": "assets/icons/icon32.png",
+      "48": "assets/icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "settings/settings.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage", "unlimitedStorage", "alarms"],
+  "host_permissions": [
+    "https://users.roblox.com/*",
+    "https://friends.roblox.com/*",
+    "https://thumbnails.roblox.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.roblox.com/users/*", "https://www.roblox.com/*/users/*"],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; img-src 'self' data: https://*.rbxcdn.com; connect-src https://users.roblox.com https://friends.roblox.com https://thumbnails.roblox.com"
+  }
+}
